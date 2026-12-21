@@ -8,7 +8,7 @@ public class AppInitializer extends AbstractAnnotationConfigDispatcherServletIni
 
     @Override
     protected Class<?> @Nullable [] getRootConfigClasses() {
-        return null;
+        return new Class<?>[] {JpaConfig.class};
     }
 
     @Override
@@ -18,6 +18,6 @@ public class AppInitializer extends AbstractAnnotationConfigDispatcherServletIni
 
     @Override
     protected String[] getServletMappings() {
-        return new String[] {"/tennis-scoreboard/api/"};
+        return new String[] {"/tennis-scoreboard/api"};
     }
 }

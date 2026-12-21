@@ -16,18 +16,21 @@ public class Match {
     @GeneratedValue(strategy = GenerationType.AUTO)
     private Long id;
 
-    @Column(name = "player1Id", nullable = false)
-    private Long player1Id;
+    @ManyToOne
+    @Column(name = "player1", nullable = false)
+    private Player firstPlayer;
 
-    @Column(name = "player2Id", nullable = false)
-    private Long player2Id;
+    @ManyToOne
+    @Column(name = "player2", nullable = false)
+    private Player secondPlayer;
 
-    @Column(name = "winnerId", nullable = false)
-    private Long winnerId;
+    @ManyToOne
+    @Column(name = "winner", nullable = false)
+    private Player winnerPlayer;
 
-    public Match(Long player1Id, Long player2Id, Long winnerId) {
-        this.player1Id = player1Id;
-        this.player2Id = player2Id;
-        this.winnerId = winnerId;
+    public Match(Player firstPlayer, Player secondPlayer, Player winnerPlayer) {
+        this.firstPlayer = firstPlayer;
+        this.secondPlayer = secondPlayer;
+        this.winnerPlayer = winnerPlayer;
     }
 }
