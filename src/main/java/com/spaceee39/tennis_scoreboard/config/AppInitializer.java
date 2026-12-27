@@ -18,6 +18,6 @@ public class AppInitializer extends AbstractAnnotationConfigDispatcherServletIni
 
     @Override
     protected String[] getServletMappings() {
-        return new String[] {"/tennis-scoreboard/api"};
+        return new String[] {"/"};
     }
 }

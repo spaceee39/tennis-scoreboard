@@ -17,15 +17,15 @@ public class Match {
     private Long id;
 
     @ManyToOne
-    @Column(name = "player1", nullable = false)
+    @JoinColumn(name = "first_player_id", nullable = false)
     private Player firstPlayer;
 
     @ManyToOne
-    @Column(name = "player2", nullable = false)
+    @JoinColumn(name = "second_player_id", nullable = false)
     private Player secondPlayer;
 
     @ManyToOne
-    @Column(name = "winner", nullable = false)
+    @JoinColumn(name = "winner_player_id", nullable = false)
     private Player winnerPlayer;
 
     public Match(Player firstPlayer, Player secondPlayer, Player winnerPlayer) {

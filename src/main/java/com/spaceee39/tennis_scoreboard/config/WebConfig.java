@@ -7,6 +7,10 @@ import org.springframework.web.servlet.config.annotation.WebMvcConfigurer;
 
 @EnableWebMvc
 @Configuration
-@ComponentScan("com.spaceee39.tennis_scoreboard")
+@ComponentScan({
+        "com.spaceee39.tennis_scoreboard.service",
+        "com.spaceee39.tennis_scoreboard.repository",
+        "com.spaceee39.tennis_scoreboard.controller"
+})
 public class WebConfig implements WebMvcConfigurer {
 }

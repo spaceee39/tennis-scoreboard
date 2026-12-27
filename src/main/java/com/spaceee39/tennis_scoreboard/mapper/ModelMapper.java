@@ -5,7 +5,4 @@ import com.spaceee39.tennis_scoreboard.model.Match;
 
 public class ModelMapper {
 
-    public Match returnMatch(MatchRequestDto dto){
-
-    }
 }
