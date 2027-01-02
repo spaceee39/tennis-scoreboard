@@ -14,9 +14,9 @@ import com.spaceee39.tennis_scoreboard.dto.respose.ErrorResponseDto;
 @RestControllerAdvice
 public class ExceptionHandlers {
 
-    //Хэндлинг ошибок с @Valid
+    //Хэндлинг ошибок с @Valid из reqDto
     @ExceptionHandler(MethodArgumentNotValidException.class)
-    @ResponseStatus(HttpStatus.UNPROCESSABLE_CONTENT)
+    @ResponseStatus(HttpStatus.BAD_REQUEST)
     public ErrorResponseDto handleNotFoundException(MethodArgumentNotValidException e){
         return new ErrorResponseDto(
                 e.getBindingResult().getAllErrors().getFirst().getDefaultMessage()

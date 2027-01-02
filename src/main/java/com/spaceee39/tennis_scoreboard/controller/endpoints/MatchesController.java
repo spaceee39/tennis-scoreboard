@@ -2,10 +2,12 @@ package com.spaceee39.tennis_scoreboard.controller.endpoints;
 
 import com.spaceee39.tennis_scoreboard.dto.request.MatchRequestDto;
 import com.spaceee39.tennis_scoreboard.dto.response.MatchesResponseDto;
+import com.spaceee39.tennis_scoreboard.dto.response.SuccessMatchCreateDto;
 import com.spaceee39.tennis_scoreboard.exceptions.NotFoundException;
 import com.spaceee39.tennis_scoreboard.service.ScoreboardService;
 import jakarta.validation.Valid;
 import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.http.RequestEntity;
 import org.springframework.web.bind.annotation.*;
 
 @RestController
@@ -21,7 +23,7 @@ public class MatchesController {
     }
 
     @PostMapping
-    public void postMatches(@RequestBody @Valid MatchRequestDto matchReq){
+    public SuccessMatchCreateDto postMatches(@RequestBody @Valid MatchRequestDto matchReq){
 
     }
 }
